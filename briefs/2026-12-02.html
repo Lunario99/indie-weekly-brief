@@ -5,36 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Weekly Indie Releases Brief — 02-12-2026</title>
 <link rel="alternate" type="application/atom+xml" title="Weekly Indie Releases Brief" href="https://lunario99.github.io/indie-weekly-brief/feed.xml">
+<meta property="og:title" content="Weekly Indie Releases Brief — 02-12-2026">
+<meta property="og:image" content="https://lunario99.github.io/indie-weekly-brief/briefs/img/2026-12-02-cover.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#5d5d63;--card:#fff;--line:#e4e1d9;--accent:#a3231f;--accent2:#1f5fa3;--tl:#fff3e8}
-@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececee;--muted:#a1a1a8;--card:#1d1d21;--line:#2f2f35;--accent:#ff7a6b;--accent2:#7db4ff;--tl:#2a1f1b}}
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6a6a70;--line:#dcd8cf;--accent:#a3231f;--link:#1f5fa3;--tl:#f3ece2}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#e9e9ec;--muted:#a1a1a8;--line:#34343a;--accent:#ff7a6b;--link:#7db4ff;--tl:#201b19}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:42rem;margin:0 auto;padding:1.25rem 1rem 3rem}
-a{color:var(--accent2);text-underline-offset:2px;word-break:break-word}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Georgia,"Iowan Old Style","Times New Roman",serif}
+main{max-width:40rem;margin:0 auto;padding:1.25rem 1.1rem 3.5rem}
+a{color:var(--link);text-underline-offset:3px;word-break:break-word}
+.sans,h1,h2,.t,.m,.s,.back,footer,blockquote{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 .back{display:inline-block;margin:.25rem 0 1rem;font-size:.9rem}
-h1{font-size:1.75rem;line-height:1.2;margin:.25rem 0 .5rem}
-h2{font-size:1.15rem;margin:2rem 0 .75rem;padding-left:.6rem;border-left:4px solid var(--accent)}
-p{margin:.5rem 0}
-blockquote{margin:1rem 0;padding:.75rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:.92rem}
-blockquote p{margin:0}
-ul{padding-left:1.2rem;margin:.5rem 0}
-section.sec>ul{list-style:none;padding:0}
-section.sec>ul>li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;margin:.6rem 0;overflow-wrap:anywhere}
-section.sec>ul>li ul{margin:.4rem 0 0}
-section.tldr{background:var(--tl);border:1px solid var(--line);border-radius:12px;padding:.25rem 1rem .5rem;margin-top:1.5rem}
-section.tldr h2{margin-top:.9rem}
-section.tldr li{margin:.4rem 0}
-hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
-footer{color:var(--muted);font-size:.85rem;margin-top:2rem}
+h1{font-size:2.2rem;line-height:1.12;margin:.25rem 0 .6rem;letter-spacing:-.02em}
+article>p{margin:.15rem 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;color:var(--muted)}
+article>p strong{font-weight:600;color:var(--fg)}
+blockquote{margin:1.4rem 0 0;padding:.1rem 0 .1rem .9rem;border-left:3px solid var(--line);color:var(--muted);font-size:.88rem;line-height:1.55}
+blockquote p{margin:.3rem 0}
+h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:3rem 0 .4rem;padding-top:1rem;border-top:2px solid var(--fg)}
+ul{padding-left:1.25rem;margin:.6rem 0}
+section.sec>ul{list-style:none;padding:0;margin:0}
+section.sec>ul>li{padding:1.15rem 0;border-bottom:1px solid var(--line);display:flow-root;overflow-wrap:anywhere}
+section.sec>ul>li:last-child{border-bottom:0}
+section.sec>ul>li ul{margin:.5rem 0 0}
+section.sec>ul>li ul li{margin:.25rem 0}
+li.e .t{font-size:.92rem;font-weight:400;line-height:1.35;color:var(--muted);margin-bottom:.25rem}
+li.e .t strong{font-size:1.15rem;font-weight:700;color:var(--fg)}
+li.e .m{font-size:.84rem;line-height:1.5;color:var(--muted);margin-bottom:.45rem}
+li.e .b{margin-bottom:.35rem}
+li.e .s{font-size:.85rem}
+li.e .s a{text-decoration:none;font-weight:600}
+li.e .s a:hover{text-decoration:underline}
+li.cmp{border-left:3px solid var(--accent);padding-left:1rem!important}
+li.cmp .b:first-of-type{margin-top:0}
+li.e img{display:block;width:100%;height:auto;border-radius:6px;margin:0 0 .7rem;background:var(--line)}
+@media (min-width:640px){li.e img{float:right;width:240px;margin:.2rem 0 .6rem 1.1rem}}
+section.tldr{margin-top:1.8rem;padding:0 0 .6rem;border-top:2px solid var(--accent);border-bottom:1px solid var(--line)}
+section.tldr h2{border-top:0;margin-top:.9rem;padding-top:0}
+section.tldr ul{padding-left:1.1rem}
+section.tldr li{margin:.55rem 0;font-size:1.04rem;line-height:1.6}
+section.tldr li::marker{color:var(--accent)}
+.hero{width:100%;height:auto;border-radius:8px;display:block;margin:.5rem 0 1.1rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0}
+footer{color:var(--muted);font-size:.85rem;margin-top:2.5rem}
+ul.briefs{list-style:none;padding:0}
+ul.briefs li{padding:1rem 0;border-bottom:1px solid var(--line)}
+ul.briefs .d{display:block;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 </style>
 </head>
 <body>
 <main>
 <a class="back" href="../index.html">← All briefs</a>
 <article>
-<h1>Weekly Indie Releases Brief</h1>
+<img class="hero" src="img/2026-12-02-cover.png" width="1200" height="630" alt="Weekly Indie Releases Brief, 02-12-2026"><h1>Weekly Indie Releases Brief</h1>
 <p><strong>Date: 02-12-2026</strong><br />
 <strong>Coverage: 25 Nov – 02 Dec (past 7 days) + next 7 days (to 09 Dec)</strong></p>
 <blockquote>
@@ -67,91 +91,53 @@ footer{color:var(--muted);font-size:.85rem;margin-top:2rem}
 </ul>
 </section><section class="sec"><h2>🩸 Horror Radar</h2>
 <ul>
-<li><strong>The Road of Dust and Sorrow</strong> (PC, PS5, Xbox Series X/S, Switch, Switch 2 · 3 Dec · price n/a) — not first-person<br />
-  Steam reviews n/a (not yet released). Tags: side-scrolling survival horror, pixel art, puzzles, scarce resources. Painted Black Games / Silver Lining Interactive. Est. sales n/a.<br />
-  A "cozy horror" in the style of 1990s Resident Evil and Silent Hill, launching on every platform the same day.<br />
-<a href="https://gagadget.com/en/729615-the-road-of-dust-and-sorrow-brings-cozy-horror-to-every-platform-dec-3/">Source</a></li>
-<li><strong>Am I Nima</strong> (Steam · 27 Nov · price n/a) — not first-person<br />
-  Steam: 98% positive from 889 ratings. Tags: Psychological Horror, Choose Your Own Adventure, Interactive Fiction. Est. sales: roughly 27,000–45,000 copies (889 ratings × a rough 30–50 multiplier; unreliable).<br />
-  Text-driven psychological horror that was the best-reviewed horror release of the week.<br />
-<a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></li>
-<li><strong>Deeper...</strong> (Steam · 22 Nov, just before the window · free)<br />
-  Steam: 100% positive from 58 ratings. Tags: Psychological Horror, Underwater, Hand-drawn. Perspective n/a. Est. sales n/a (free to play).<br />
-<a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></li>
-<li>👁️ <strong>UnderMire</strong> (Steam · "December 2026", exact date n/a · price n/a)<br />
-  No user reviews yet. Tags: First-Person, Horror, Co-op, Action Roguelike, Roguelite, Hand-drawn. The page does not mention a delay.<br />
-<a href="https://store.steampowered.com/app/3366370">Source</a></li>
-<li>👁️ <strong>Dread Neighbor</strong> (Steam · release date n/a · price n/a)<br />
-  3D first-person psychological horror from ghostcase, the studio behind <em>Dread Flats</em>. The free demo is live.<br />
-<a href="https://www.gamespress.com/A-Promising-Psychological-Horror-Title-for-2026-Dread-Neighbor-Demo-No">Source</a></li>
-<li>👁️ <strong>Until the Fire Dies</strong> (Steam · planned 2026, date n/a)<br />
-  First-person survival horror. The demo has an Endless Survival mode: chop wood by day, keep the fire alive at night.<br />
-<a href="https://store.steampowered.com/app/4864410">Source</a></li>
-<li>👁️ <strong>The Hollowing</strong> (Steam · later in 2026, date n/a)<br />
-  First-person horror flight sim from Rubeki, the solo developer of <em>Lorn's Lure</em>. A free demo is live.<br />
-<a href="https://allthings.how/?p=208206">Source</a></li>
+<li class="e"><div class="t"><strong>The Road of Dust and Sorrow</strong> (PC, PS5, Xbox Series X/S, Switch, Switch 2 · 3 Dec · price n/a) — not first-person</div><div class="m">Steam reviews n/a (not yet released). Tags: side-scrolling survival horror, pixel art, puzzles, scarce resources. Painted Black Games / Silver Lining Interactive. Est. sales n/a.</div><div class="b">A "cozy horror" in the style of 1990s Resident Evil and Silent Hill, launching on every platform the same day.</div><div class="s"><a href="https://gagadget.com/en/729615-the-road-of-dust-and-sorrow-brings-cozy-horror-to-every-platform-dec-3/">Source</a></div></li>
+<li class="e"><div class="t"><strong>Am I Nima</strong> (Steam · 27 Nov · price n/a) — not first-person</div><div class="m">Steam: 98% positive from 889 ratings. Tags: Psychological Horror, Choose Your Own Adventure, Interactive Fiction. Est. sales: roughly 27,000–45,000 copies (889 ratings × a rough 30–50 multiplier; unreliable).</div><div class="b">Text-driven psychological horror that was the best-reviewed horror release of the week.</div><div class="s"><a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></div></li>
+<li class="e"><div class="t"><strong>Deeper...</strong> (Steam · 22 Nov, just before the window · free)</div><div class="b">Steam: 100% positive from 58 ratings. Tags: Psychological Horror, Underwater, Hand-drawn. Perspective n/a. Est. sales n/a (free to play).</div><div class="s"><a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></div></li>
+<li class="e"><img loading="lazy" alt="UnderMire cover art (Steam)" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3366370/140ddd9329fd37f87fd74bdd3eec5762814ce8b5/header.jpg?t=1794492074" /><div class="t">👁️ <strong>UnderMire</strong> (Steam · "December 2026", exact date n/a · price n/a)</div><div class="b">No user reviews yet. Tags: First-Person, Horror, Co-op, Action Roguelike, Roguelite, Hand-drawn. The page does not mention a delay.</div><div class="s"><a href="https://store.steampowered.com/app/3366370">Source</a></div></li>
+<li class="e"><div class="t">👁️ <strong>Dread Neighbor</strong> (Steam · release date n/a · price n/a)</div><div class="b">3D first-person psychological horror from ghostcase, the studio behind <em>Dread Flats</em>. The free demo is live.</div><div class="s"><a href="https://www.gamespress.com/A-Promising-Psychological-Horror-Title-for-2026-Dread-Neighbor-Demo-No">Source</a></div></li>
+<li class="e"><img loading="lazy" alt="Until the Fire Dies cover art (Steam)" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4864410/e52e107138db8545bc1b12c472c9f5dda1d09a3c/header.jpg?t=1784905244" /><div class="t">👁️ <strong>Until the Fire Dies</strong> (Steam · planned 2026, date n/a)</div><div class="b">First-person survival horror. The demo has an Endless Survival mode: chop wood by day, keep the fire alive at night.</div><div class="s"><a href="https://store.steampowered.com/app/4864410">Source</a></div></li>
+<li class="e"><div class="t">👁️ <strong>The Hollowing</strong> (Steam · later in 2026, date n/a)</div><div class="b">First-person horror flight sim from Rubeki, the solo developer of <em>Lorn's Lure</em>. A free demo is live.</div><div class="s"><a href="https://allthings.how/?p=208206">Source</a></div></li>
 </ul>
 </section><section class="sec"><h2>New Releases (past 7 days)</h2>
 <ul>
-<li><strong>Attack of the Astrals</strong> (Steam · 26 Nov · price n/a)<br />
-  Steam: 100% positive from 58 ratings. Tags: Strategy, Turn-Based Tactics, Turn-Based Combat. Est. sales: roughly 1,700–2,900 copies (58 ratings × a rough 30–50 multiplier; unreliable).<br />
-  Turn-based tactics game that launched with a perfect score on GameGrin's weekly top-rated list.<br />
-<a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></li>
+<li class="e"><div class="t"><strong>Attack of the Astrals</strong> (Steam · 26 Nov · price n/a)</div><div class="m">Steam: 100% positive from 58 ratings. Tags: Strategy, Turn-Based Tactics, Turn-Based Combat. Est. sales: roughly 1,700–2,900 copies (58 ratings × a rough 30–50 multiplier; unreliable).</div><div class="b">Turn-based tactics game that launched with a perfect score on GameGrin's weekly top-rated list.</div><div class="s"><a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></div></li>
 <li><strong>Am I Nima</strong> (Steam · 27 Nov): see Horror Radar.</li>
 </ul>
 </section><section class="sec"><h2>Upcoming (next 7 days)</h2>
 <ul>
 <li><strong>The Road of Dust and Sorrow</strong> (multi-platform · 3 Dec · price n/a): see Horror Radar.</li>
-<li><strong>Possessed Kingdom</strong> (Steam · 3 Dec · price n/a)<br />
-  Reviews: none yet. Turn-based roguelike deckbuilder where cards become buildings, from Pipa Studios. A free demo is already live.<br />
-<a href="https://tbreak.com/possessed-kingdom-steam-release-date/">Source</a></li>
-<li><strong>Edenfall: Legacy of the First Wardens</strong> (Steam · 8 Dec · price n/a)<br />
-  Reviews: none yet. Everflux Games' action adventure where the heroine shifts into a wolf, raccoon or raven. Funded by a 2024 Kickstarter; the demo has been on Steam since June 2024.<br />
-<a href="https://tbreak.com/edenfall-steam-launch-8-december/">Source</a></li>
-<li><strong>Wrath of the Arcane Realms</strong> (Steam · planned Q4 2026, exact date n/a · price n/a)<br />
-  Hexagon-based, turn-based roguelike strategy: assemble 3 heroes from 6 and draft skills. The Steam page still listed it as not yet available when I checked.<br />
-<a href="https://store.steampowered.com/app/4363570">Source</a></li>
+<li class="e"><div class="t"><strong>Possessed Kingdom</strong> (Steam · 3 Dec · price n/a)</div><div class="b">Reviews: none yet. Turn-based roguelike deckbuilder where cards become buildings, from Pipa Studios. A free demo is already live.</div><div class="s"><a href="https://tbreak.com/possessed-kingdom-steam-release-date/">Source</a></div></li>
+<li class="e"><div class="t"><strong>Edenfall: Legacy of the First Wardens</strong> (Steam · 8 Dec · price n/a)</div><div class="b">Reviews: none yet. Everflux Games' action adventure where the heroine shifts into a wolf, raccoon or raven. Funded by a 2024 Kickstarter; the demo has been on Steam since June 2024.</div><div class="s"><a href="https://tbreak.com/edenfall-steam-launch-8-december/">Source</a></div></li>
+<li class="e"><img loading="lazy" alt="Wrath of the Arcane Realms cover art (Steam)" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4363570/4201b638bb79cde3855fe6946273b1be13c16021/header.jpg?t=1769715172" /><div class="t"><strong>Wrath of the Arcane Realms</strong> (Steam · planned Q4 2026, exact date n/a · price n/a)</div><div class="b">Hexagon-based, turn-based roguelike strategy: assemble 3 heroes from 6 and draft skills. The Steam page still listed it as not yet available when I checked.</div><div class="s"><a href="https://store.steampowered.com/app/4363570">Source</a></div></li>
 </ul>
 </section><section class="sec"><h2>Demos &amp; Events</h2>
 <ul>
-<li><strong>Horror demos live now (undated for this window):</strong> <em>Dread Neighbor</em>, <em>Until the Fire Dies</em> and <em>The Hollowing</em> (see Horror Radar). <em>PENANCE</em> (psychological survival horror, full release late February 2027) keeps its demo up until the next Steam Next Fest.<br />
-<a href="https://www.gamespress.com/PENANCE-DEMO-NOW-AVAILABLE-ON-STEAM-AND-AVAILABLE-AT-STEAM-SCREAM-V-FE">Source</a></li>
-<li><strong>Next Steam Next Fest: February 2027</strong>, per the PENANCE announcement. Steam Scream V (horror) ended 2 Nov.<br />
-<a href="https://www.gamespress.com/PENANCE-DEMO-NOW-AVAILABLE-ON-STEAM-AND-AVAILABLE-AT-STEAM-SCREAM-V-FE">Source</a></li>
+<li class="e"><div class="b"><strong>Horror demos live now (undated for this window):</strong> <em>Dread Neighbor</em>, <em>Until the Fire Dies</em> and <em>The Hollowing</em> (see Horror Radar). <em>PENANCE</em> (psychological survival horror, full release late February 2027) keeps its demo up until the next Steam Next Fest.</div><div class="s"><a href="https://www.gamespress.com/PENANCE-DEMO-NOW-AVAILABLE-ON-STEAM-AND-AVAILABLE-AT-STEAM-SCREAM-V-FE">Source</a></div></li>
+<li class="e"><div class="t"><strong>Next Steam Next Fest: February 2027</strong>, per the PENANCE announcement. Steam Scream V (horror) ended 2 Nov.</div><div class="s"><a href="https://www.gamespress.com/PENANCE-DEMO-NOW-AVAILABLE-ON-STEAM-AND-AVAILABLE-AT-STEAM-SCREAM-V-FE">Source</a></div></li>
 </ul>
 </section><section class="sec"><h2>Sales &amp; Bundles</h2>
 <ul>
-<li><strong>Steam Winter Sale: 17 Dec – 4 Jan 2027</strong> (10am Pacific), alongside the 2026 Steam Awards voting.<br />
-<a href="https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english">Source</a></li>
-<li><strong>Epic Games Store Holiday Sale: 10 Dec – 7 Jan 2027</strong> per a secondary summary of the developer guide; I could not confirm it on Epic's own page.<br />
-<a href="https://tech-insider.org/ie/?p=2318">Source</a></li>
+<li class="e"><div class="t"><strong>Steam Winter Sale: 17 Dec – 4 Jan 2027</strong> (10am Pacific), alongside the 2026 Steam Awards voting.</div><div class="s"><a href="https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english">Source</a></div></li>
+<li class="e"><div class="t"><strong>Epic Games Store Holiday Sale: 10 Dec – 7 Jan 2027</strong> per a secondary summary of the developer guide; I could not confirm it on Epic's own page.</div><div class="s"><a href="https://tech-insider.org/ie/?p=2318">Source</a></div></li>
 </ul>
 </section><section class="sec"><h2>Godot &amp; Tools</h2>
 <ul>
-<li><strong>Godot 4.8 is still in pre-release.</strong> The latest build I could verify is <strong>beta 4 (18 Nov)</strong>: 123 fixes from 58 contributors, and the team called it a possible final beta. I found no RC 2 or stable release. No exact stable date is announced. Highlights of the cycle include mip-level texture streaming, multi-bounce ambient occlusion, a redesigned editor and symbol renaming. <strong>.NET builds require .NET 10.</strong><br />
-<a href="https://godotengine.org/article/dev-snapshot-godot-4-8-beta-4/">Godot blog (beta 4)</a> · <a href="https://www.linuxcompatible.org/story/godot-48-beta-1-released-feature-freeze-and-final-testing-begin/">.NET 10 requirement</a></li>
+<li class="e"><div class="b"><strong>Godot 4.8 is still in pre-release.</strong> The latest build I could verify is <strong>beta 4 (18 Nov)</strong>: 123 fixes from 58 contributors, and the team called it a possible final beta. I found no RC 2 or stable release. No exact stable date is announced. Highlights of the cycle include mip-level texture streaming, multi-bounce ambient occlusion, a redesigned editor and symbol renaming. <strong>.NET builds require .NET 10.</strong></div><div class="s"><a href="https://godotengine.org/article/dev-snapshot-godot-4-8-beta-4/">Godot blog (beta 4)</a> · <a href="https://www.linuxcompatible.org/story/godot-48-beta-1-released-feature-freeze-and-final-testing-begin/">.NET 10 requirement</a></div></li>
 </ul>
 </section><section class="sec"><h2>Industry Trends</h2>
 <ul>
-<li><strong>Godot's Steam footprint is growing fast.</strong> Godot-made Steam releases went from 375 (2023) to 819 (2024) to 1,229 (2025), and <em>Slay the Spire 2</em> had the 20th biggest launch in Steam history.<br />
-<a href="https://www.gamesradar.com/games/roguelike/steam-stats-for-slay-the-spire-2s-engine-godot-show-strong-signs-of-exponential-growth/">Source</a></li>
-<li><strong>Top-rated new releases skew casual and idle.</strong> Of GameGrin's top-rated list for 23–29 Nov, the highest entries were idlers, cleaning and simulation games; the only horror titles were <em>Am I Nima</em> and <em>Deeper...</em>, and the only tactics title was <em>Attack of the Astrals</em>. No first-person shooters made the list.<br />
-<a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></li>
+<li class="e"><div class="b"><strong>Godot's Steam footprint is growing fast.</strong> Godot-made Steam releases went from 375 (2023) to 819 (2024) to 1,229 (2025), and <em>Slay the Spire 2</em> had the 20th biggest launch in Steam history.</div><div class="s"><a href="https://www.gamesradar.com/games/roguelike/steam-stats-for-slay-the-spire-2s-engine-godot-show-strong-signs-of-exponential-growth/">Source</a></div></li>
+<li class="e"><div class="b"><strong>Top-rated new releases skew casual and idle.</strong> Of GameGrin's top-rated list for 23–29 Nov, the highest entries were idlers, cleaning and simulation games; the only horror titles were <em>Am I Nima</em> and <em>Deeper...</em>, and the only tactics title was <em>Attack of the Astrals</em>. No first-person shooters made the list.</div><div class="s"><a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></div></li>
 </ul>
 </section><section class="sec"><h2>🚩 Comparables to Your Games</h2>
 <ul>
-<li>🚩 <strong>Comparable: The Road of Dust and Sorrow</strong> relates to your <strong>first-person horror game</strong>. Does well: 150,000+ wishlists on Steam (publisher figure) after a five-month demo, plus a same-day launch on PC, PS5, Xbox, Switch and Switch 2. What makes it work: a recognisable retro survival-horror formula and a long demo runway. Watch: price is not announced and it is side-scrolling, so the genre appeal differs from first-person.<br />
-<a href="https://gagadget.com/en/729615-the-road-of-dust-and-sorrow-brings-cozy-horror-to-every-platform-dec-3/">Source</a></li>
-<li>🚩 <strong>Comparable: Am I Nima</strong> relates to your <strong>first-person horror game</strong>. Does well: 98% positive from 889 ratings in its first three days, which is strong review sentiment for a launch week. What makes it work: a short, text-driven format with a high review count for its size. Watch: it is interactive fiction, not first-person, and price, length and streamer appeal are n/a.<br />
-<a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></li>
-<li>🚩 <strong>Comparable: UnderMire</strong> relates to your <strong>first-person horror game</strong>. First-person co-op horror roguelite with a hand-drawn look. It is still unreleased with no reviews, and its page shows only a December 2026 window. Check its launch reviews and price next Monday; both are n/a now. What would make it work is co-op appeal, but I have no data on that.<br />
-<a href="https://store.steampowered.com/app/3366370">Source</a></li>
-<li>🚩 <strong>Comparable: Attack of the Astrals</strong> relates to your <strong>tactical roguelite</strong>. Does well: 100% positive from 58 ratings in launch week. Watch: the sample is small, and price, wishlist and sales figures are n/a.<br />
-<a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></li>
-<li>🚩 <strong>Comparable: Shadowstone</strong> relates to your <strong>tactical roguelite</strong>. A 1–4 player tactics roguelite from the <em>Sunderfolk</em> team, set for Steam and Epic Early Access at $14.99 (currency as stated by the source). Does well: a public playtest since March and a publisher behind it. Watch: Early Access is mouse and keyboard only, and no launch date is confirmed in the sources I found.<br />
-<a href="https://www.gematsu.com/2026/02/co-op-tactics-roguelite-game-shadowstone-announced-for-pc">Gematsu</a> · <a href="https://store.steampowered.com/app/4180840">Steam</a></li>
-<li>🚩 <strong>Comparable: Wrath of the Arcane Realms</strong> relates to your <strong>tactical roguelite</strong>. Squad-sized hex tactics roguelike (3 heroes from 6, skill drafting) planned for Q4 2026. Watch its launch timing against the Winter Sale; price and reviews are n/a.<br />
-<a href="https://store.steampowered.com/app/4363570">Source</a></li>
+<li class="e cmp"><div class="b">🚩 <strong>Comparable: The Road of Dust and Sorrow</strong> relates to your <strong>first-person horror game</strong>. Does well: 150,000+ wishlists on Steam (publisher figure) after a five-month demo, plus a same-day launch on PC, PS5, Xbox, Switch and Switch 2. What makes it work: a recognisable retro survival-horror formula and a long demo runway. Watch: price is not announced and it is side-scrolling, so the genre appeal differs from first-person.</div><div class="s"><a href="https://gagadget.com/en/729615-the-road-of-dust-and-sorrow-brings-cozy-horror-to-every-platform-dec-3/">Source</a></div></li>
+<li class="e cmp"><div class="b">🚩 <strong>Comparable: Am I Nima</strong> relates to your <strong>first-person horror game</strong>. Does well: 98% positive from 889 ratings in its first three days, which is strong review sentiment for a launch week. What makes it work: a short, text-driven format with a high review count for its size. Watch: it is interactive fiction, not first-person, and price, length and streamer appeal are n/a.</div><div class="s"><a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></div></li>
+<li class="e cmp"><div class="b">🚩 <strong>Comparable: UnderMire</strong> relates to your <strong>first-person horror game</strong>. First-person co-op horror roguelite with a hand-drawn look. It is still unreleased with no reviews, and its page shows only a December 2026 window. Check its launch reviews and price next Monday; both are n/a now. What would make it work is co-op appeal, but I have no data on that.</div><div class="s"><a href="https://store.steampowered.com/app/3366370">Source</a></div></li>
+<li class="e cmp"><div class="b">🚩 <strong>Comparable: Attack of the Astrals</strong> relates to your <strong>tactical roguelite</strong>. Does well: 100% positive from 58 ratings in launch week. Watch: the sample is small, and price, wishlist and sales figures are n/a.</div><div class="s"><a href="https://www.gamegrin.com/news/top-rated-steam-pc-games-released-last-week-23rd29th-of-november-2026">Source</a></div></li>
+<li class="e cmp"><img loading="lazy" alt="Shadowstone cover art (Steam)" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180840/5d5f917d3f20e1615197b2b3bcddf0522ae63f5d/header.jpg?t=1793412042" /><div class="b">🚩 <strong>Comparable: Shadowstone</strong> relates to your <strong>tactical roguelite</strong>. A 1–4 player tactics roguelite from the <em>Sunderfolk</em> team, set for Steam and Epic Early Access at $14.99 (currency as stated by the source). Does well: a public playtest since March and a publisher behind it. Watch: Early Access is mouse and keyboard only, and no launch date is confirmed in the sources I found.</div><div class="s"><a href="https://www.gematsu.com/2026/02/co-op-tactics-roguelite-game-shadowstone-announced-for-pc">Gematsu</a> · <a href="https://store.steampowered.com/app/4180840">Steam</a></div></li>
+<li class="e cmp"><div class="b">🚩 <strong>Comparable: Wrath of the Arcane Realms</strong> relates to your <strong>tactical roguelite</strong>. Squad-sized hex tactics roguelike (3 heroes from 6, skill drafting) planned for Q4 2026. Watch its launch timing against the Winter Sale; price and reviews are n/a.</div><div class="s"><a href="https://store.steampowered.com/app/4363570">Source</a></div></li>
 </ul></section>
 </article>
 <footer><a href="../index.html">← All briefs</a> · <a href="../feed.xml">RSS feed</a></footer>

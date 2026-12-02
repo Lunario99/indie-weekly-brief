@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#0d0f14}
+.c{position:relative;width:1200px;height:630px;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#f4f1ea;
+background:radial-gradient(900px 500px at 78% 30%,#5a1418 0%,rgba(90,20,24,0) 70%),radial-gradient(700px 500px at 15% 90%,#0e3b45 0%,rgba(14,59,69,0) 70%),#0d0f14}
+svg{position:absolute;inset:0}
+.t{position:absolute;left:70px;bottom:78px;right:70px}
+.k{font-size:24px;letter-spacing:.18em;text-transform:uppercase;color:#ff8a78;font-weight:600}
+h1{font-size:84px;line-height:1.02;margin:14px 0 18px;font-weight:800;letter-spacing:-.02em}
+.s{font-size:28px;color:#c9c6bf}
+.d{position:absolute;right:70px;top:56px;font-size:30px;font-weight:700;color:#f4f1ea;border:2px solid #f4f1ea55;border-radius:999px;padding:8px 22px}
+</style></head><body><div class="c">
+<svg width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0f14" stop-opacity="0"/><stop offset="1" stop-color="#0d0f14" stop-opacity=".92"/></linearGradient>
+    <radialGradient id="eye" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5a45"/><stop offset=".55" stop-color="#b3261e"/><stop offset="1" stop-color="#4a0d0d"/></radialGradient>
+  </defs>
+  <!-- tactical grid (perspective floor) -->
+  <g stroke="#2f7f8f" stroke-opacity=".38" stroke-width="2" fill="none">
+    <path d="M0 330 H1200"/><path d="M0 365 H1200"/><path d="M0 410 H1200"/><path d="M0 468 H1200"/><path d="M0 540 H1200"/><path d="M0 630 H1200"/>
+    <path d="M600 300 L-300 630"/><path d="M600 300 L-40 630"/><path d="M600 300 L260 630"/><path d="M600 300 L600 630"/><path d="M600 300 L940 630"/><path d="M600 300 L1240 630"/><path d="M600 300 L1500 630"/>
+  </g>
+  <!-- highlighted tiles -->
+  <polygon points="520,410 600,410 640,468 540,468" fill="#ff5a45" fill-opacity=".28" stroke="#ff8a78" stroke-width="2"/>
+  <polygon points="700,365 765,365 790,410 715,410" fill="#4fd1c5" fill-opacity=".22" stroke="#4fd1c5" stroke-width="2"/>
+  <!-- horror eye -->
+  <g transform="translate(840 200)">
+    <path d="M-170 0 Q0 -120 170 0 Q0 120 -170 0 Z" fill="#12090a" stroke="#ff8a78" stroke-opacity=".7" stroke-width="3"/>
+    <circle r="62" fill="url(#eye)"/>
+    <ellipse rx="14" ry="48" fill="#0d0f14"/>
+    <circle cx="-22" cy="-22" r="9" fill="#fff" fill-opacity=".55"/>
+  </g>
+  <!-- fog -->
+  <ellipse cx="300" cy="330" rx="420" ry="46" fill="#9fb8c0" fill-opacity=".06"/>
+  <ellipse cx="900" cy="372" rx="380" ry="38" fill="#9fb8c0" fill-opacity=".06"/>
+  <rect y="260" width="1200" height="370" fill="url(#fade)"/>
+</svg>
+<div class="d" id="d"></div>
+<div class="t">
+  <div class="k">Weekly briefing</div>
+  <h1>Weekly Indie<br>Releases Brief</h1>
+  <div class="s">First-person horror · Tactical roguelites · Godot</div>
+</div>
+</div><script>document.getElementById("d").textContent=new URLSearchParams(location.search).get("d")||""</script></body></html>
