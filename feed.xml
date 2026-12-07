@@ -4,8 +4,139 @@
   <id>https://lunario99.github.io/indie-weekly-brief/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://lunario99.github.io/indie-weekly-brief/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://lunario99.github.io/indie-weekly-brief/"/>
-  <updated>2026-12-02T00:34:45Z</updated>
+  <updated>2026-12-07T00:54:02Z</updated>
   <author><name>Weekly Indie Releases Brief</name></author>
+  <entry>
+    <id>https://lunario99.github.io/indie-weekly-brief/briefs/2026-12-07.html</id>
+    <title>Weekly Indie Releases Brief — 07-12-2026</title>
+    <link rel="alternate" type="text/html" href="https://lunario99.github.io/indie-weekly-brief/briefs/2026-12-07.html"/>
+    <published>2026-12-07T00:54:02Z</published>
+    <updated>2026-12-07T00:54:02Z</updated>
+    <summary type="text">- Valve cancelled the February 2027 Steam Next Fest. Announced on 30 Nov because the growing volume of games, demos and DLC is delaying build review. No replacement is planned for 2026; the next Next Fest is 14–21 June 2027. This changes the demo-timing plan for any 2027 launch.
+- Godot 4.8 is at RC 2 (4 Dec), 28 fixes from 19 contributors. Stable is not announced. The .NET build now requires .NET 10.
+- Shadowstone (co-op tactics roguelite) has an Early Access date: 21 Jan 2027, US$14.99, PC only on Steam and Epic, with a demo already available.
+- First-person horror: Eyes of the Elderwood leaves Early Access for a 29 Jan 2027 1.0 at US$12.99, and Books &amp; Blood (first-person survival horror, early December on Steam) has a free demo.
+- Sales windows: Epic Holiday Sale starts 10 Dec, Steam Winter Sale starts 17 Dec.</summary>
+    <content type="html"><![CDATA[<p><img src="https://lunario99.github.io/indie-weekly-brief/briefs/img/2026-12-07-cover.png" width="1200" height="630" alt="Weekly Indie Releases Brief, 07-12-2026"></p><h1>Weekly Indie Releases Brief</h1>
+<p><strong>Date: 07-12-2026</strong><br />
+<strong>Coverage: 30 Nov – 07 Dec (past 7 days) + next 7 days (to 14 Dec)</strong></p>
+<blockquote>
+<p>Data note: Steam store pages could not be read this run (fetches were blocked), so there are no Steam review scores, no game art and almost no prices; those are n/a rather than guessed. Figures come from news posts, Valve's own event announcement via press coverage, and the Godot blog. No prices are in AUD. I did not find a verified weekly Steam top-rated or top-seller list for 30 Nov – 6 Dec, so the past-week release coverage is thin. Correction to last week's brief: it said the next Steam Next Fest was February 2027; Valve has since cancelled that event. 👁️ marks games confirmed as first-person.</p>
+</blockquote>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Valve cancelled the February 2027 Steam Next Fest.</strong> Announced on 30 Nov because the growing volume of games, demos and DLC is delaying build review. No replacement is planned for 2026; the next Next Fest is <strong>14–21 June 2027</strong>. This changes the demo-timing plan for any 2027 launch.</li>
+<li><strong>Godot 4.8 is at RC 2</strong> (4 Dec), 28 fixes from 19 contributors. Stable is not announced. The .NET build now requires <strong>.NET 10</strong>.</li>
+<li><strong>Shadowstone</strong> (co-op tactics roguelite) has an <strong>Early Access date: 21 Jan 2027, US$14.99</strong>, PC only on Steam and Epic, with a demo already available.</li>
+<li><strong>First-person horror:</strong> <em>Eyes of the Elderwood</em> leaves Early Access for a <strong>29 Jan 2027</strong> 1.0 at US$12.99, and <em>Books &amp; Blood</em> (first-person survival horror, early December on Steam) has a free demo.</li>
+<li><strong>Sales windows:</strong> Epic Holiday Sale starts <strong>10 Dec</strong>, Steam Winter Sale starts <strong>17 Dec</strong>.</li>
+</ul>
+</section><section class="sec"><h2>🎯 Priority Genres</h2>
+<ul>
+<li><strong>First-person horror:</strong><ul>
+<li>👁️ <em>Eyes of the Elderwood</em> (PC 1.0, 29 Jan 2027, $12.99)</li>
+<li>👁️ <em>Books &amp; Blood</em> (Steam, early Dec 2026, free demo)</li>
+<li><em>Echograph</em> (demo live, mixes isometric and first-person views)</li>
+</ul>
+</li>
+<li><strong>Tactical / squad roguelites:</strong><ul>
+<li><em>Shadowstone</em> (Early Access 21 Jan 2027, $14.99)</li>
+<li><em>Dark Age Dinos</em> (listed for Early Access 10 Dec by one source; see Upcoming)</li>
+<li><em>Hired Blade</em> (strategy, Early Access from 1 Dec)</li>
+</ul>
+</li>
+<li><strong>Godot-made games:</strong> none confirmed for this window. The engine news is Godot 4.8 RC 2 (see Godot &amp; Tools).</li>
+</ul>
+</section><section class="sec"><h2>🩸 Horror Radar</h2>
+<ul>
+<li>👁️ <strong>Eyes of the Elderwood</strong> (PC 1.0 on 29 Jan 2027; consoles later, date n/a · $12.99 on PC)<br />
+  Steam reviews n/a. Tags: first-person, adventure horror, Slavic folklore. Est. sales n/a. Virtual Sanctuary / Forever Entertainment.<br />
+  Leaves Steam Early Access with new levels, bosses, story, a bestiary and more languages. Combat is hand-drawn spells plus a revolver, with a sanity system that changes what you see and hear. A free demo is on PC and PlayStation.<br />
+<a href="https://worthplaying.com/article/2026/12/1/news/151549-eyes-of-the-elderwood-leaving-steam-early-access-gets-january-2027-pc-release-date-with-consoles-to-follow-pcps5-demo-available-trailer/">Source</a></li>
+<li>👁️ <strong>Books &amp; Blood</strong> (Steam · early Dec 2026, exact date n/a · price n/a)<br />
+  Steam reviews n/a. Tags: first-person survival horror, haunted bookshop, roguelite-style loop. Three-person team, no publisher announced.<br />
+  You are a customer trapped in a haunted bookshop, searching back rooms for specific books and returning to the safe room alive to hit a daily quota, with earnings going into stat upgrades. A free 30–50 minute demo is live. Described as being in the style of <em>Order 13</em>.<br />
+<a href="https://www.playnews.gg/en/announcements/books-blood-a-first-person-survival-horror-in-the-style-of-order-13-free-to-try-on-steam">Source</a></li>
+<li><strong>Echograph</strong> (PC / Steam Deck · release date n/a · price n/a)<br />
+  Steam reviews n/a. Debut game from Pappy's Pipe Dream (solo developer). The demo (about 45 minutes) went up on 20 Nov.<br />
+  PSX-style horror where you photograph vengeful spirits with an occult camera, compared to <em>Fatal Frame</em>. It switches between isometric and first-person views, so it is not purely first-person.<br />
+<a href="https://tbreak.com/echograph-demo-steam/">Source</a></li>
+</ul>
+</section><section class="sec"><h2>Upcoming (next 7 days)</h2>
+<ul>
+<li><strong>Caves of Qud: Diaspora</strong> (PC · 9 Dec · $14.99, Early Access)<br />
+  Expansion for the turn-based roguelike <em>Caves of Qud</em>. Reviews n/a.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+<li><strong>Warhammer 40,000: Rogue Trader – Processional of the Damned</strong> (PC, PS5, Xbox Series X|S · 8 Dec · price n/a)<br />
+  Expansion for the turn-based CRPG. Reviews n/a.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+<li><strong>Dark Age Dinos</strong> (PC · 10 Dec per one source, Early Access · price n/a)<br />
+  Tactical roguelite from Woolly Walrus Games: armored dinosaur squads, short missions, up to 4-player online co-op, demo on Steam. Turn Based Lovers' December list gives 10 Dec but contradicts itself on dates, and its own earlier demo article gave no date, so treat the date as unconfirmed.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+</ul>
+</section><section class="sec"><h2>New Releases (past 7 days)</h2>
+<ul>
+<li><strong>Hired Blade</strong> (Steam · 1 Dec, Early Access · price n/a)<br />
+  Strategy title. Reviews n/a; I could not verify tags or summary beyond the genre label.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+<li><strong>Mythical Whalers</strong> (Steam · 4 Dec, Early Access · price n/a)<br />
+  Seafaring RPG. Reviews n/a.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+<li><strong>Ad Iterum</strong> (Steam · 3 Dec · price n/a)<br />
+  Roguelike RPG. Reviews n/a.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+</ul>
+</section><section class="sec"><h2>Demos &amp; Events</h2>
+<ul>
+<li><strong>Steam Next Fest February 2027 is cancelled.</strong> Valve announced it on the evening of 30 Nov, citing review delays from the surge in games, demos and DLC, the need to rework how the event runs, and slow setup for new Steam Direct developers. Developers registered for February are removed automatically and can sign up for June. Games released in the meantime will not be eligible. A Valve developer Q&amp;A planned for 8 Dec was postponed, with an update promised early in 2027.<br />
+<a href="https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/">Source</a></li>
+<li><strong>Next Steam Next Fest: 14–21 June 2027</strong>, 10am Pacific.<br />
+<a href="https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/">Source</a></li>
+<li><strong>Other Valve themed fests in the H1 2027 schedule</strong> (published before the cancellation): Couch Co-Op Fest 8–15 Feb, Witch Fest 22–26 Apr. No horror-specific fest is listed for H1 2027.<br />
+<a href="https://www.notebookcheck.net/Valve-announces-Steam-Sales-and-Festivals-for-first-half-of-2027.1344181.0.html">Source</a></li>
+<li><strong>Demos live now:</strong> <em>Books &amp; Blood</em>, <em>Echograph</em>, <em>Eyes of the Elderwood</em> and <em>Shadowstone</em> all have free demos (see entries).</li>
+</ul>
+</section><section class="sec"><h2>Sales &amp; Bundles</h2>
+<ul>
+<li><strong>Epic Games Store Holiday Sale: 10 Dec – 7 Jan 2027</strong> (11am ET). Covers standard editions, DLC and add-ons, not deluxe editions.<br />
+<a href="https://www.digitalcitizen.life/epic-games-store-holiday-mystery-game-december-10-2026-holiday-sale/">Source</a></li>
+<li><strong>Steam Winter Sale: 17 Dec – 4 Jan 2027.</strong><br />
+<a href="https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/">Source</a></li>
+</ul>
+</section><section class="sec"><h2>Early Access</h2>
+<ul>
+<li><strong>Shadowstone</strong> (PC · Early Access 21 Jan 2027 · $14.99): see Comparables.<br />
+<a href="https://www.gematsu.com/2026/12/shadowstone-launches-in-early-access-on-january-21-2027">Source</a></li>
+</ul>
+</section><section class="sec"><h2>Godot &amp; Tools</h2>
+<ul>
+<li><strong>Godot 4.8 RC 2 (4 Dec).</strong> Regression-fix snapshot after RC 1 (released the previous Friday): 28 fixes from 19 contributors, including reverting the "Variant destructor/clear skip zeroing Object<em>" change, PackedScene metadata support and a scene-reimport fix, and a macOS fallback to Metal/Vulkan. </em><em>Known issue:</em><em> scenes that use metadata in packed scenes need it removed before upgrading to RC 2. The stable release is not announced. </em><em>The .NET build requires .NET 10.0 or newer</em>* (raised from .NET 8), which matters for your C# projects.<br />
+<a href="https://godotengine.org/article/release-candidate-godot-4-8-rc-2/">Godot blog</a></li>
+</ul>
+</section><section class="sec"><h2>Funding &amp; Publisher News</h2>
+<ul>
+<li><strong>Griffin Gaming Partners' $100M Special Opportunities Fund</strong> (reported 6 May 2026, background rather than this week). Run by Hooded Horse CEO Tim Bender; backed 15 games so far, including the turn-based tactics game <em>Menace</em>. Relevant as a possible funding route for a tactics project.<br />
+<a href="https://www.gamesradar.com/games/breakout-hits-with-comparatively-modest-budgets-keep-schooling-aaa-so-the-ceo-of-strategy-powerhouse-and-manor-lords-publisher-hooded-horse-is-heading-a-new-usd100-million-fund-for-indies/">Source</a></li>
+</ul>
+</section><section class="sec"><h2>Industry Trends</h2>
+<ul>
+<li><strong>Steam's content volume is straining Valve's own tooling.</strong> The Next Fest cancellation shows build review, not just discoverability, is now a bottleneck, and the next demo festival is six months out.<br />
+<a href="https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/">Source</a></li>
+</ul>
+</section><section class="sec"><h2>🚩 Comparables to Your Games</h2>
+<ul>
+<li>🚩 <strong>Comparable: Eyes of the Elderwood</strong> relates to your <strong>first-person horror game</strong>. Does well: a long Early Access runway into a dated 1.0 (29 Jan 2027), a free demo on PC and PlayStation, and a $12.99 price point. What makes it work: a distinctive hook (hand-drawn spells plus a revolver, sanity effects on sight and sound) and a deliberately retro look (vertex lighting, bitcrusher audio). Watch: Steam review score and Early Access sales are n/a.<br />
+<a href="https://worthplaying.com/article/2026/12/1/news/151549-eyes-of-the-elderwood-leaving-steam-early-access-gets-january-2027-pc-release-date-with-consoles-to-follow-pcps5-demo-available-trailer/">Source</a></li>
+<li>🚩 <strong>Comparable: Books &amp; Blood</strong> relates to your <strong>first-person horror game</strong>. Does well: a tight, repeatable loop (enter, retrieve, return to the safe room, upgrade) that a 30–50 minute free demo can show, from a three-person team. What makes it work: a clear daily-quota structure and a small-scale setting. Watch: price, release date and any review data are n/a.<br />
+<a href="https://www.playnews.gg/en/announcements/books-blood-a-first-person-survival-horror-in-the-style-of-order-13-free-to-try-on-steam">Source</a></li>
+<li>🚩 <strong>Comparable: Shadowstone</strong> relates to your <strong>tactical roguelite</strong>. Does well: a demo already out, a dated Early Access launch (21 Jan 2027), and a clear $14.99 price on Steam and Epic with a publisher (Dreamhaven) behind it. It launches with seven heroes and promises more in the following weeks. Watch: 1–4 player co-op positioning differs from a single-player squad game, and review and wishlist data are n/a.<br />
+<a href="https://www.gematsu.com/2026/12/shadowstone-launches-in-early-access-on-january-21-2027">Source</a></li>
+<li>🚩 <strong>Comparable: Dark Age Dinos</strong> relates to your <strong>tactical roguelite</strong>. A squad tactics roguelite with short missions and recruiting after each run, up to 4-player co-op, and a demo that has been on Steam since 2024. Early Access is reportedly 10 Dec but unconfirmed; price is n/a. Worth watching its first-week reception as a small-studio tactics roguelite launch.<br />
+<a href="https://turnbasedlovers.com/news/december-2026s-biggest-turn-based-rpg-releases/">Source</a></li>
+<li>🚩 <strong>Comparable: Steam Next Fest cancellation</strong> relates to <strong>both projects</strong>. If you planned a February 2027 demo push, that window is gone; the next big demo event is 14–21 June 2027, and smaller themed fests (for example Couch Co-Op Fest 8–15 Feb) may suit co-op titles.<br />
+<a href="https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/">Source</a></li>
+</ul></section>]]></content>
+  </entry>
   <entry>
     <id>https://lunario99.github.io/indie-weekly-brief/briefs/2026-12-02.html</id>
     <title>Weekly Indie Releases Brief — 02-12-2026</title>
