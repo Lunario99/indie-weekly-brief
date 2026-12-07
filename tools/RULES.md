@@ -11,14 +11,19 @@ Read this before writing a brief. Do not change the design or the tools unless t
 ## Markdown format
 - Plain standard Markdown. No wiki-links, no frontmatter, no private notes.
 - Order: `# Weekly Indie Releases Brief`, `**Date: DD-MM-YYYY**`, `**Coverage: DD Mon – DD Mon (past 7 days) + next 7 days**`, optional `> Data note: ...` blockquote, then `## TL;DR`, `## 🎯 Priority Genres`, `## 🩸 Horror Radar`, `## New Releases`, `## Upcoming`, `## Demos & Events`, `## Sales & Bundles`, `## Early Access`, `## Devlogs & Postmortems`, `## Godot & Tools`, `## Funding & Publisher News`, `## Industry Trends`, `## 🚩 Comparables to Your Games`. Omit sections with nothing verified. `## TL;DR` must be followed by another `## ` section (the feed summary parser needs that).
-- Entry: `* **Title** (platform · date · price)` then indented lines (2 spaces, `  `): stats line (Steam % / count, Metacritic, est. sales, tags), one-line summary, `[Source](url)` as the last line. The title line is <= 170 chars, the Source line is only a link.
+- Entry: `* **Title** (platform · date · price)` then indented lines (2 spaces, `  `): stats line (Steam % / count, Metacritic, est. sales, tags), one-line summary, then the link line as the last line (`[Source](url) · [Steam](url)`, see Game art). The title line is <= 170 chars, the link line contains only links.
 - Comparable entries start with `🚩 Comparable:` as the first line of the entry; the page styles them with an accent bar.
 - 👁️ marks confirmed first-person games. Write `n/a` for unknown data. Label sales estimates as estimates.
 - Only use URLs actually seen in results. If sources are blocked, say so in the data note.
 
-## Game art
-- Only for entries where you fetched the Steam store page and read the exact hashed header URL (`https://shared.<cdn>.steamstatic.com/store_item_assets/steam/apps/<id>/<hash>/header.jpg?t=...`). Never guess or construct a URL. Never copy images into the repo (hotlink only).
-- Format: first line of the entry is `* ![Name cover art (Steam)](hashed-url)`, and the `**Title** (...)` line follows as the next indented line. At most about 4-6 entries per brief (priority genres, top releases). No art when the page was unreadable.
+## Game art and Steam links (every game, no skipping)
+- EVERY game that gets its own entry (Horror Radar, New Releases, Upcoming, Early Access, Comparables, etc.) must have BOTH the game art line and a Steam link. Do not limit art to the top few. Games only named in passing in the TL;DR or Priority Genres lists are exempt, but if a game is worth naming it should have an entry somewhere with art.
+- Art comes only from a Steam store page you fetched, using the exact hashed header URL (`https://shared.<cdn>.steamstatic.com/store_item_assets/steam/apps/<id>/<hash>/header.jpg?t=...`). Never guess or construct a URL. Never copy images into the repo (hotlink only).
+- To fetch a Steam page: WebSearch "<game> Steam" first, then WebFetch the store.steampowered.com URL exactly as the search returned it (never recall, build or edit a Steam URL; that triggers an unanswerable permission prompt in unattended runs). If a fetch fails, search again or try another returned URL (e.g. a `?l=` variant) before giving up.
+- Format: first line of the entry is `* ![Name cover art (Steam)](hashed-url)`, and the `**Title** (...)` line follows as the next indented line. The last line is the link line: `[Source](url) · [Steam](https://store.steampowered.com/app/<id>)` (keep it a pure link line under 90 characters of text; if the news source and the Steam page are the same, one `[Steam](url)` is enough). The Steam link must be a URL that a search or fetch result returned.
+- Comparable entries need art and a Steam link too (repeat art if the game already appeared earlier).
+- A game that is not on Steam (console, mobile, itch.io or Epic only): use that store page's art only if you fetched it and read the image URL, link that store page, and say in the entry "not on Steam". If the Steam page genuinely could not be fetched after retries, write "(art and Steam link unavailable: <error seen>)" on the stats line and mention it in the data note and notification. Never silently skip.
+- Before building, check that every entry has an art line and a Steam link (or a stated reason).
 
 ## Cover
 - `google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=1200,630 --screenshot=briefs/img/<slug>-cover.png "file://$PWD/tools/cover.html?d=DD-MM-YYYY"`
